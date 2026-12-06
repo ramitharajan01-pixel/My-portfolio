@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R.R. Ramithaa – Preschool &amp; Primary Teacher</title>
+<meta name="description" content="Portfolio of R.R. Ramithaa, a preschool and primary teacher in Chennai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf8f1; --surface:#ffffff; --ink:#1d2b25; --muted:#55645c; --line:#e4ded0;
+  --green:#1f6f50; --green-soft:#dcefe5; --sun:#f6c445; --coral:#ef7b66; --sky:#6cb7e0; --plum:#9a6fc4;
+  --on-color:#1d2b25;
+  --display:'Fredoka','Trebuchet MS',system-ui,sans-serif;
+  --body:'Nunito','Segoe UI',system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#14201b; --surface:#1c2c25; --ink:#f2efe6; --muted:#aab9b0; --line:#2f4339;
+    --green:#5fc79a; --green-soft:#21382e; color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 var(--body)}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 1.25rem}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav .wrap{display:flex;gap:1.25rem;align-items:center;justify-content:space-between;padding-top:.7rem;padding-bottom:.7rem;flex-wrap:wrap}
+nav b{font:700 1.15rem var(--display)}
+nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--ink);font-weight:700}
+nav a:hover{color:var(--green)}
+
+/* hero */
+.hero{padding:3.5rem 0 3rem}
+.blocks{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.blocks span{display:grid;place-items:center;width:clamp(2.6rem,8.5vw,4.6rem);aspect-ratio:1;border-radius:14px;
+  font:700 clamp(1.5rem,5vw,2.8rem) var(--display);color:var(--on-color);box-shadow:0 5px 0 rgba(0,0,0,.18);
+  transform:rotate(var(--r));animation:pop .6s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--i)*70ms)}
+.blocks .gap{width:.6rem;background:none;box-shadow:none;animation:none}
+@keyframes pop{from{transform:translateY(-30px) rotate(0);opacity:0}}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);max-width:18ch}
+.hero p{max-width:56ch;color:var(--muted);font-size:1.15rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font:600 1rem var(--display);text-decoration:none;border:2px solid var(--green)}
+.btn.main{background:var(--green);color:#fff}
+.btn.alt{color:var(--green)}
+.btn:hover{transform:translateY(-2px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.main{color:#10201a}}
+
+section{padding:3rem 0}
+section h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:1.2rem}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:start}
+.about p{margin:0 0 1rem}
+.facts{background:var(--green-soft);border-radius:24px;padding:1.4rem 1.5rem}
+.facts h3{font-size:1.2rem;margin-bottom:.6rem}
+.facts dl{margin:0}
+.facts dt{font-weight:700;margin-top:.7rem}
+.facts dd{margin:0;color:var(--muted)}
+
+/* classroom skills */
+.skills{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
+.skill{border-radius:22px;padding:1.3rem;color:var(--on-color)}
+.skill h3{font-size:1.25rem;margin-bottom:.35rem}
+.skill p{margin:0;font-size:.98rem;line-height:1.55}
+.s1{grid-column:span 3;background:var(--sun)}
+.s2{grid-column:span 3;background:var(--sky)}
+.s3{grid-column:span 2;background:var(--coral)}
+.s4{grid-column:span 2;background:#a6dcb8}
+.s5{grid-column:span 2;background:#cdb4ea}
+
+/* timeline */
+.timeline{border-left:4px solid var(--green);margin-left:.6rem;padding-left:1.6rem;display:grid;gap:2rem}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:calc(-1.6rem - 12px);top:.35rem;width:20px;height:20px;border-radius:50%;background:var(--sun);border:4px solid var(--green)}
+.job h3{font-size:1.4rem}
+.job .when{color:var(--muted);font-weight:700;margin:.1rem 0 .7rem}
+.job ul{margin:0;padding-left:1.2rem}
+.job li{margin-bottom:.4rem}
+details{margin-top:.8rem;border:2px solid var(--line);border-radius:16px;background:var(--surface);padding:.6rem 1rem}
+summary{cursor:pointer;font:600 1.05rem var(--display)}
+details ul{margin-top:.7rem}
+
+/* education */
+.edu{display:grid;gap:.7rem}
+.edu div{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:.8rem 1.1rem}
+.edu b{font-family:var(--display);font-weight:600}
+.edu span{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.chips span{background:var(--green-soft);border-radius:999px;padding:.3rem .9rem;font-weight:700;font-size:.95rem}
+
+.contact{background:var(--green);color:#fff;border-radius:32px;padding:2.5rem 1.6rem;text-align:center}
+.contact h2{margin-bottom:.5rem}
+.contact p{margin:0 auto 1.2rem;max-width:44ch}
+.contact a{color:#fff;font:600 1.15rem var(--display)}
+.contact .links{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .contact{background:#21382e}}
+footer{padding:2rem 0 3rem;text-align:center;color:var(--muted);font-size:.95rem}
+
+@media (max-width:760px){
+  .about{grid-template-columns:1fr}
+  .skills{grid-template-columns:1fr}
+  .skill{grid-column:auto!important}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+@media print{nav,.btns{display:none}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <b>R.R. Ramithaa</b>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#classroom">Classroom</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+<header class="hero">
+  <div class="wrap">
+    <div class="blocks" role="img" aria-label="R. R. Ramithaa spelled in alphabet blocks">
+      <span style="--i:0;--r:-4deg;background:var(--coral)">R</span>
+      <span style="--i:1;--r:3deg;background:var(--sun)">R</span>
+      <span class="gap"></span>
+      <span style="--i:2;--r:-2deg;background:var(--sky)">R</span>
+      <span style="--i:3;--r:4deg;background:#a6dcb8">A</span>
+      <span style="--i:4;--r:-3deg;background:var(--plum)">M</span>
+      <span style="--i:5;--r:2deg;background:var(--coral)">I</span>
+      <span style="--i:6;--r:-4deg;background:var(--sun)">T</span>
+      <span style="--i:7;--r:3deg;background:var(--sky)">H</span>
+      <span style="--i:8;--r:-2deg;background:#a6dcb8">A</span>
+      <span style="--i:9;--r:4deg;background:var(--plum)">A</span>
+    </div>
+    <h1>Preschool and primary teacher in Chennai</h1>
+    <p>I teach kindergarten, phonics and public speaking, and I bring music, dance and play into every lesson so young children learn with confidence and joy.</p>
+    <div class="btns">
+      <a class="btn main" href="#experience">See my experience</a>
+      <a class="btn alt" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About me</h2>
+      <p>I am a motivated teacher with experience in kindergarten, preschool and primary classrooms. I care about inclusive education, multicultural recognition and performance art.</p>
+      <p>My sessions are balanced and creative, and they stay within the curriculum framework. I want students to grow into people who make a positive impact on their local communities.</p>
+      <p>Beyond the classroom, I coordinate school cultural events and train students for dance competitions.</p>
+    </div>
+    <aside class="facts">
+      <h3>At a glance</h3>
+      <dl>
+        <dt>Currently</dt><dd>Union Christian Public School</dd>
+        <dt>Teaching</dt><dd>Kindergarten, phonics, public speaking</dd>
+        <dt>Languages</dt><dd>Tamil, English, Malayalam</dd>
+        <dt>Training</dt><dd>Nursery Training Course</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section id="classroom">
+  <div class="wrap">
+    <h2>In my classroom</h2>
+    <div class="skills">
+      <div class="skill s1"><h3>Play-based learning</h3><p>Hands-on activities that turn English, number work and general awareness into experiences children remember.</p></div>
+      <div class="skill s2"><h3>Phonics and speaking</h3><p>Foundational reading and pronunciation, plus public speaking classes that build confidence in primary students.</p></div>
+      <div class="skill s3"><h3>Music and movement</h3><p>Songs, dance and movement make lessons lively.</p></div>
+      <div class="skill s4"><h3>Kind, social children</h3><p>Sharing, cooperation and empathy, taught by example.</p></div>
+      <div class="skill s5"><h3>Parents as partners</h3><p>Regular updates and simple ideas for learning at home.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <article class="job">
+        <h3>Union Christian Public School</h3>
+        <p class="when">June 2025 to present</p>
+        <ul>
+          <li>Handle kindergarten classes with engaging, age-appropriate learning experiences.</li>
+          <li>Teach phonics to primary students to build reading and pronunciation skills.</li>
+          <li>Run public speaking classes that grow communication skills and confidence.</li>
+          <li>Work with the school's cultural team, coordinating inter-school and inter-house events from planning to execution.</li>
+          <li>Train students for external dance competitions and cultural events.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <h3>Auxilium Academy, Kodambakkam</h3>
+        <p class="when">Pre-school teaching staff, June 2024 to May 2025</p>
+        <ul>
+          <li>Taught English, number work and general awareness using age-appropriate strategies.</li>
+          <li>Ran play-based activities that reinforce concepts through experience.</li>
+          <li>Assessed progress through observation, worksheets and informal evaluations, with detailed records.</li>
+          <li>Kept parents informed about progress and behaviour, and guided home-based learning.</li>
+        </ul>
+        <details>
+          <summary>More about this role</summary>
+          <ul>
+            <li>Scheduled daily routines that balanced playtime, story sessions and creative arts.</li>
+            <li>Planned curriculum and addressed individual student needs with colleagues.</li>
+            <li>Helped organise cultural programmes, sports days and parent-teacher meetings.</li>
+            <li>Watched for signs of illness, developmental delays or emotional distress and acted on them.</li>
+            <li>Used music, dance and movement to make learning joyful.</li>
+            <li>Maintained attendance records, report cards and other documentation.</li>
+          </ul>
+        </details>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education and skills</h2>
+    <div class="edu">
+      <div><b>Nursery Training Course</b><span>PSBBSS School, K.K. Nagar</span></div>
+      <div><b>PGDM in HR and Marketing</b><span>Indian Institute of Planning and Management</span></div>
+      <div><b>B.A. in Tourism and Travel Management</b><span>Anna Adarsh College, Madras University</span></div>
+      <div><b>Diploma in Fashion Designing</b><span>Kothari Academy</span></div>
+      <div><b>Higher Secondary and High School</b><span>C.S.I. Jessie Moses Mat. Higher Secondary School</span></div>
+    </div>
+    <div class="chips" aria-label="Skills">
+      <span>Microsoft Office</span><span>Adobe Photoshop</span><span>Fast learner</span><span>Team player</span><span>Dedicated</span><span>Positive attitude</span>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Let's talk about your little learners</h2>
+      <p>I would love to hear from schools, parents and event teams in Chennai.</p>
+      <div class="links">
+        <a href="mailto:ramitharajan01@gmail.com">ramitharajan01@gmail.com</a>
+        <a href="tel:+917305956988">+91 73059 56988</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="y">2026</span> R.R. Ramithaa · Chennai, Tamil Nadu</div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
